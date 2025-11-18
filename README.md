@@ -75,4 +75,3 @@ If you want, I can also generate:
 ✅ A detailed version
 ✅ A professional GitHub version
 ✅ A version with architecture diagrams
-Just tell me!
