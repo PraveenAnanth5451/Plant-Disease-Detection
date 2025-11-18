@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data / models (optional if big)
+data/
+datasets/
+models/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
